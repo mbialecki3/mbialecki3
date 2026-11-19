@@ -471,7 +471,7 @@
 <rect
     x="240"
     y="294"
-    width="278.9"
+    width="610.0"
     height="12"
     rx="5"
     fill="url(#activityGradient)"
@@ -483,7 +483,7 @@
     text-anchor="end"
     class="mono muted"
 >
-    32
+    70
 </text>
 
 
@@ -507,7 +507,7 @@
 <rect
     x="240"
     y="316"
-    width="3.0"
+    width="383.4"
     height="12"
     rx="5"
     fill="url(#activityGradient)"
@@ -519,7 +519,7 @@
     text-anchor="end"
     class="mono muted"
 >
-    0
+    44
 </text>
 
 
@@ -544,7 +544,7 @@
     y="408"
     class="mono value"
 >
-    261
+    343
 </text>
 
 
@@ -561,7 +561,7 @@
     y="408"
     class="mono value"
 >
-    67
+    77
 </text>
 
 
